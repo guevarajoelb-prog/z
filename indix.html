@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Good Morning</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(120deg, #ffcc70, #ff8177);
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 4rem;
+      color: white;
+      text-shadow: 0 0 20px rgba(255,255,255,0.8);
+      animation: float 3s ease-in-out infinite,
+                 glow 2s ease-in-out infinite alternate;
+    }
+
+    p {
+      color: white;
+      font-size: 1.5rem;
+      opacity: 0;
+      animation: fadeIn 3s forwards 1.5s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #fff;
+      }
+      to {
+        text-shadow: 0 0 30px #fff, 0 0 60px #ffd700;
+      }
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Sun animation */
+    .sun {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fff176, #fbc02d);
+      border-radius: 50%;
+      top: 10%;
+      left: 10%;
+      animation: rise 6s ease-in-out infinite;
+    }
+
+    @keyframes rise {
+      0% {
+        transform: translateY(50px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+      100% {
+        transform: translateY(50px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sun"></div>
+
+  <div class="container">
+    <h1>Good Morning ☀️</h1>
+    <p>zup morning sana you have a good night sleep</p>
+    <p>baka mamaya pa ako magising kumain ka pag gising mo ahh</p>
+    <p>my magagalit talaga sayo pag dika kumain</p>
+    <p>chat you later pag gising ko moring ulit</p>
+    <p>FROM- EL</p>
+  </div>
+
+</body>
+</html>
